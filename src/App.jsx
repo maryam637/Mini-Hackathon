@@ -88,7 +88,7 @@ export default function App() {
     <div className="min-h-screen bg-[#fffcfc] text-slate-800 font-sans selection:bg-rose-200">
       
       {/* NAVBAR */}
-      <nav className="fixed w-full z-[100] top-0 bg-white/90 backdrop-blur-lg border-b border-rose-100 px-6 py-2 transition-all">
+      <nav className="fixed w-full `z-[100]` top-0 bg-white/90 backdrop-blur-lg border-b border-rose-100 px-6 py-2 transition-all">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <img src={logo} className="h-16 md:h-20 w-auto cursor-pointer" alt="Logo" />
           
@@ -102,7 +102,7 @@ export default function App() {
             />
           </div>
 
-          <div className="flex items-center gap-8 text-xs font-bold tracking-[0.1em] uppercase">
+          <div className="flex items-center gap-8 text-xs font-bold `tracking-[0.1em]` uppercase">
             <a className="hover:text-rose-500 transition cursor-pointer hidden lg:block border-b-2 border-transparent hover:border-rose-500">Shop</a>
             <a className="hover:text-rose-500 transition cursor-pointer hidden lg:block border-b-2 border-transparent hover:border-rose-500">About</a>
             <button onClick={() => setIsDrawerOpen(true)} className="relative group">
@@ -122,12 +122,12 @@ export default function App() {
       </nav>
 
       {/* HERO SECTION */}
-      <header className="relative w-full h-[550px] md:h-[700px] mt-20 flex items-center overflow-hidden">
+      <header className="relative w-full `h-[550px]` `md:h-[700px]` mt-20 flex items-center overflow-hidden">
         {/* Background Image */}
         <div className="absolute inset-0">
           <img src={image1} className="w-full h-full object-cover" alt="Premium Beauty" />
           {/* Subtle Pink Overlay */}
-          <div className="absolute inset-0 bg-gradient-to-r from-rose-100/60 via-transparent to-transparent"></div>
+          <div className="absolute inset-0 `bg-gradient-to-r` from-rose-100/60 via-transparent to-transparent"></div>
         </div>
 
         {/* Content */}
@@ -189,7 +189,7 @@ export default function App() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
             {filteredProducts.map(product => (
-              <div key={product.id} className="bg-white rounded-[2rem] p-5 shadow-sm hover:shadow-2xl hover:-translate-y-3 transition-all duration-500 group">
+              <div key={product.id} className="bg-white `rounded-[2rem]` p-5 shadow-sm hover:shadow-2xl hover:-translate-y-3 transition-all duration-500 group">
                 <div className="relative h-72 rounded-3xl overflow-hidden mb-6 bg-rose-50">
                   <img src={product.img} className="w-full h-full object-cover group-hover:scale-105 transition duration-700" alt={product.name} />
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-all"></div>
@@ -274,7 +274,7 @@ export default function App() {
             <button onClick={() => setIsDrawerOpen(false)} className="text-slate-400 hover:text-rose-500 transition-all text-4xl leading-none">&times;</button>
           </div>
 
-          <div className="flex-grow overflow-y-auto p-8 space-y-8">
+          <div className="`flex-grow` overflow-y-auto p-8 space-y-8">
             {cart.length === 0 ? (
               <div className="text-center py-20 space-y-4">
                 <div className="w-20 h-20 bg-rose-50 rounded-full flex items-center justify-center mx-auto">
@@ -313,7 +313,7 @@ export default function App() {
               <span className="font-serif text-xl text-slate-700">Subtotal</span>
               <span className="text-3xl font-bold text-rose-600">${total}</span>
             </div>
-            <button className="w-full bg-rose-500 text-white py-5 rounded-[1.5rem] font-bold shadow-2xl shadow-rose-200 hover:bg-rose-600 transition-all hover:-translate-y-1 active:scale-95 uppercase tracking-widest text-sm">
+            <button className="w-full bg-rose-500 text-white py-5 `rounded-[1.5rem]` font-bold shadow-2xl shadow-rose-200 hover:bg-rose-600 transition-all hover:-translate-y-1 active:scale-95 uppercase tracking-widest text-sm">
               Complete Checkout
             </button>
             <p className="text-center text-[10px] text-slate-400 font-bold uppercase tracking-widest">
